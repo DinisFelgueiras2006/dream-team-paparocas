@@ -1,7 +1,7 @@
 Ficha
 Aluno: Gonçalo Dias
 Treinador: Dinis Felgueiras
-Capitão: 
+Capitão: Pavlidis
 Estádio: sao tiago Bernabeu
 
 Nº - Posição - Jogador
