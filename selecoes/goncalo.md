@@ -1,7 +1,7 @@
 Ficha
 Aluno: Gonçalo Dias
 Treinador: Dinis Felgueiras
-Capitão: Pedro perazzini
+Capitão: 
 Estádio: sao tiago Bernabeu
 
 Nº - Posição - Jogador
