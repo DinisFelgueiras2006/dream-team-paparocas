@@ -1,13 +1,13 @@
 Aluno: Pedo Perazzini
 Treinador: Pedro Mesquita
-Capitão: Joana Mesquita
+Capitão: Joanna Hangai
 Estádio: Pateo Barceló
 
 Nº | Posição | Jogador
 1 GR Matilde obs Michelin 2
 22 DD Clara obs Lesbica
 3 DC Casquinha
-4 DC Joana Mesquita obs filha do stor
+24 DC Mariana
 26 DE Vvizinha obs covarde
 21 MC Madalena Damiao
 5 MC Raquel obs do povo
